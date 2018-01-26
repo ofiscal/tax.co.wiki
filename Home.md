@@ -1,1 +1,1 @@
-Welcome to the tax.co wiki!
+(You're probably here to see the articles listed in the menu on the right.)
