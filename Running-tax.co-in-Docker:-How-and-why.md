@@ -7,7 +7,7 @@ tax.co is written in Python using Numpy, Scipy and Pandas. The libraries used wi
 
 Install Docker.
 
-Get the continuumio/anaconda3 Docker image of Anaconda, by running 'docker pull continuumio/anaconda3'.
+Get the continuumio/anaconda3 Docker image of Anaconda, by running `docker pull continuumio/anaconda3`.
 
 Download this Git repository, with 'git clone https://github.com/JeffreyBenjaminBrown/tax.co'.
 
