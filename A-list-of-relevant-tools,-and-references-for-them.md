@@ -20,4 +20,4 @@ iPython is a browser-based development environment good for exploring data visua
 
 [Docker](https://www.docker.com) is a container system for software. When someone builds a Docker image, anybody with Docker (regardless of what operatinig system they're running) can run that container and expect the same behavior.
 
-[DockerHub](hub.docker.com)x is a place where a lot of people keep their Docker images.
+[DockerHub](hub.docker.com) is a place where a lot of people keep their Docker images.
