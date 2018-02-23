@@ -23,13 +23,27 @@ iPython is a browser-based development environment good for exploring data visua
 [DockerHub](hub.docker.com) is a place where a lot of people keep their Docker images.
 
 
+
 # Freeplane
 
 [Freeplane](https://www.freeplane.org/wiki/index.php/Home) is an open-source application for mapping knowledge as a tree of foldable natural language objects (words, sentences, paragraphs) called |vertices". It is useful for organizing non-tabular information, such as plans, requirements, or how to use a dataset.
 
+
 ## Installing Freeplane
 
 On Linux it is easily installed via apt; on other operating systems you'll probably have to download a binary or build from source.
+
+
+## Using Freeplane
+
+Documentation elsewhere makes Freeplane look complicated, but really there are a very small number of commands to know. The key concept is that sometimes you are editing the text within a vertex, and sometimes you are rearranging the vertices in the tree. In either mode, highlight, cut, copy and paste work like they do in most apps. 
+
+In tree-mode, up, down, left and right do what you would expect. Spacebar "folds" or "unfolds" a branch of the tree: When a vertex is unfolded you see its children, and maybe their children, etc; when the vertex is folded you see it but not its descendents. Pressing Enter creates a new sibling under the current vertex, and enters text-mode, so you can put text in the new vertex. Pressing Insert creates a new child of the current vertex, and again enters text-mode so you can write in it.
+
+You can also enter text-mode by pressing Home or End. Exit it by pressing Enter. To create a newline within a node, press Shift-Enter.
+
+That's all there is to it!
+
 
 ## Making Freeplane cooperate with Git
 
