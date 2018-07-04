@@ -52,3 +52,7 @@ Freeplane stores data in a verbose XML format, which can interact badly with a v
 The problem is that by default, Freeplane saves a parameter in each vertex indicating whether the vertex is folded or not. Therefore simply viewing the document can appear to change the structure of the document, bloating the size of its history in Git.
 
 The solution is easy: In Preferences, under "Save folding", select "Never". Now save those preferences: click "Save" at the bottom of the Preferences window, name the file something like "options", and leave it in the default path provided (which will be something like "~/.config/freeplane/1.6.x/"). Last, restart Freeplane.
+
+# TeX
+
+[TeX](https://www.tug.org/begin.html) is a programming language for document creation. You describe what text and images you want, and it creates a nice-looking PDF for you.
