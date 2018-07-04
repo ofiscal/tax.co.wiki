@@ -49,7 +49,7 @@ Run this: `opt/conda/bin/conda install jupyter -y --quiet && /opt/conda/bin/jupy
 It will process for a little while, and then display a URL you can visit to interact with iPython.
 
 
-## How to quit
+## How to quit Docker
 
 Exit Python with `exit()`. Now you're back in the Bash shell; you can futz around there and return to Python with `python3`.
 
