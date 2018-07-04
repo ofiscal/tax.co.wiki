@@ -15,7 +15,7 @@ Download this Git repository, with `git clone https://github.com/JeffreyBenjamin
 
 In the example below, I have located that folder at `/home/jeff/javeriana/tax.co`. You'll want to put it somewhere else; change those paths accordingly.
 
-Each time you run it, Docker will create a virtual Linux system. By default that system is disconnected from your native system. However, you can "mount" a native folder to a folder in the Docker system, which causes them to share their contents; you can read and write to the file from either system.
+Each time you run it, Docker will create a virtual Linux system. By default that system is disconnected from your native system. However, you can "mount" a native folder to a folder in the Docker system, which causes them to share their contents; you can read and write to the file from either system. (Once Dockmer has control of a folder, you might need to use `sudo` to modify it from outside of Docker.)
 
 Run the Docker image, mounting your native tax.co folder to the /mnt folder in the Docker image: `sudo docker run --name anac -p 8888:8888 -itd -v /home/jeff/javeriana/tax.co:/mnt continuumio/anaconda3`. This starts a Docker container named `anac`. (A Docker "container" is an environment running the code in a Docker "image".)
 
