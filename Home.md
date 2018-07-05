@@ -1,4 +1,4 @@
-For an introduction, see the article on [how to start using tax.co](https://github.com/JeffreyBenjaminBrown/tax.co/wiki/Running-tax.co-in-Docker:-How-and-why).
+For an introduction, see the article on [how to start using tax.co](https://github.com/JeffreyBenjaminBrown/tax.co/wiki/How-to-run-tax.co).
 
 Some information about the datasets this project uses can be found in the [freeplane](freeplane) subfolder.
 
