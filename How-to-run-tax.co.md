@@ -14,7 +14,7 @@ Open a Bash view into that Docker container: `sudo docker exec -it tax-co bash`.
 
 # Get the data
 
-The project uses the [data found here](https://livejaverianaedu-my.sharepoint.com/:f:/g/personal/brown-j_javeriana_edu_co/Ev-W6b6TILRCk8oApROTz1YBvUQNX_HcsaAacj2xpwAIXQ). Copy the two `.tgz` files in the OneDrive `surveys/` folder into `tax.co/data/`.
+The project uses the [data found here](https://livejaverianaedu-my.sharepoint.com/:f:/g/personal/brown-j_javeriana_edu_co/Ev-W6b6TILRCk8oApROTz1YBvUQNX_HcsaAacj2xpwAIXQ). Copy the two `.tgz` files in the `surveys/` folder, and the file `coicop-vat.csv` from the `vat/` folder, into `tax.co/data/` on your computer. (To my knowledge, this has to be done manually; the OneDrive repository for Universidad Javeriana disallows the use of tools like wget and curl.)
 
 # Run the code
 
