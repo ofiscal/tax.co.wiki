@@ -12,9 +12,11 @@ Run the Docker image, mounting your native tax.co folder to the `/mnt` folder in
 
 Open a Bash view into that Docker container: `sudo docker exec -it tax-co bash`.
 
+
 # Get the data
 
 The project uses the [data found here](https://livejaverianaedu-my.sharepoint.com/:f:/g/personal/brown-j_javeriana_edu_co/Ev-W6b6TILRCk8oApROTz1YBvUQNX_HcsaAacj2xpwAIXQ?e=bbyI9j). Copy the two `.tgz` files in the `surveys/` folder, and the file `coicop-vat.csv` from the `vat/` folder, into `tax.co/data/` on your computer. (To my knowledge, this has to be done manually; the OneDrive repository for Universidad Javeriana disallows the use of tools like wget and curl.)
+
 
 # Run the code
 
@@ -22,9 +24,9 @@ First, from `tax.co/data/`, run `make raw_data`. This will extract the contents 
 
 Then, from the project's root folder (`tax.co/`), run `make vat_pdf_1`. This will build a lot of data sets, and some images, and some tables, and finally a pretty PDF report.
 
-For how to hack the code, see the next section.
 
-# Two ways to run Python in the Docker container
+# Hack the code
+## Two ways to run Python in the Docker container
 
 You can run a Python REPL in the Docker container. This gives you the advantage of a searchable command history. However, graphics cannot be viewed from within it; they must be output to a file, which can then be viewed from a (native) application.
 
@@ -33,7 +35,7 @@ Alternatively, you can run iPython. This lets you run and edit code in a .ipynb 
 I typically open two Bash views into the same Docker container, and run iPython in one and a Python REPL in the other. When I want to explore graphics I use the browser; the rest of the time I use the REPL.
 
 
-## How to launch a Python REPL from within a Bash view of a Docker container
+## Running Python in Bash in Docker
 
 From within the Bash view, change directories to the one where the code is mounted: `cd /mnt`.
 
@@ -42,14 +44,14 @@ Run `python3`. Now you're in a Python shell, which is running within the Bash sh
 Finally, you can execute the code: `exec(open("vat.py").read())`.
 
 
-## How to launch iPython from within a Bash view of a Docker container
+## launching iPython from Bash in Docker
 
 Run this: `opt/conda/bin/conda install jupyter -y --quiet && /opt/conda/bin/jupyter notebook --notebook-dir=/mnt --ip='*' --port=8888 --no-browser --allow-root`.
 
 It will process for a little while, and then display a URL you can visit to interact with iPython.
 
 
-## How to quit Docker
+# To quit Docker
 
 Exit Python with `exit()`. Now you're back in the Bash shell; you can futz around there and return to Python with `python3`.
 
