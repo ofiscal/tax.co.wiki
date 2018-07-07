@@ -1,3 +1,5 @@
+# Set up some software
+
 Download this Git repository, with `git clone https://github.com/JeffreyBenjaminBrown/tax.co`.
 
 In the example below, I have located that folder at `/home/jeff/javeriana/tax.co`. You'll want to put it somewhere else; change those paths accordingly.
@@ -23,6 +25,8 @@ The project uses the [data found here](https://livejaverianaedu-my.sharepoint.co
 First, from `tax.co/data/`, run `make raw_data`. This will extract the contents of the two archives you downloaded, rename them as needed, and move them into some appropriately-structured folders.
 
 Then, from the project's root folder (`tax.co/`), run `make vat_pdf_1`. This will build a lot of data sets, and some images, and some tables, and finally a pretty PDF report.
+
+If your computer's resources are lke mine, you might have to kill your web browser when building the subsamples. (make echoes each command it's about to run to the screen, so you what it's doing; when it says `PYTHONPATH='.' python3 python/subsample.py`, it's building the subsamples.)
 
 
 # Hack the code
