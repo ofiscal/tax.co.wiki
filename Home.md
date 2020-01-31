@@ -1,1 +1,1 @@
-See the [README](/ofiscal/tax.co/README.md) to get started.
+See the [README](https://github.com/ofiscal/tax.co/blob/master/README.md) to get started.
